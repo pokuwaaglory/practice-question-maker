@@ -13,10 +13,10 @@ A Python notebook that turns a short lesson note into 5 multiple-choice question
 
 **Output:** 
 1. What do plants use to make food?
-   A. Sunlight, water, and carbon dioxide
-   B. Sugar, oxygen, and soil
-   C. Chlorophyll and oxygen
-   D. Water and leaves only
+   - A. Sunlight, water, and carbon dioxide
+   - B. Sugar, oxygen, and soil
+   - C. Chlorophyll and oxygen
+   - D. Water and leaves only
 
 2. What is the food that plants make called?
    A. Oxygen
@@ -51,6 +51,3 @@ AI output can contain mistakes, so a teacher must review every question before u
 
 ## Privacy
 Never enter real pupils' names or data. The API key is stored in Colab Secrets and is not in the code.
-
-## Next steps
-[One or two ideas in your own words, for example difficulty levels or exporting a worksheet.]
