@@ -45,9 +45,14 @@ A Python notebook that turns a short lesson note into 5 multiple-choice question
 Answer key: 1. A, 2. B, 3. C, 4. D, 5. B
 
 ## Testing and limitations
-I tested the tool on 4 lesson notes (photosynthesis, fractions, the water cycle and nouns), 20 questions in total. I checked every question against its note, and I found no factual errors in the final version. Initially so options gave partially true answers so I had to rework or revisit the instruction and got it right on second try.
+I tested the tool on 4 lesson notes (photosynthesis, fractions, the water cycle and nouns), 20 questions in total. I checked every question against its note, and I found no factual errors in the final version. In the first version, some answer options were partly true, so I reworked the instruction, and the second version was correct.
 
 AI output can contain mistakes, so a teacher must review every question before using it.
 
 ## Privacy
 Never enter real pupils' names or data. The API key is stored in Colab Secrets and is not in the code.
+
+## How to run
+1. Get a free API key from Google AI Studio.
+2. In Google Colab, save it as a secret named GEMINI_API_KEY.
+3. Open practice_question_maker.ipynb and run the cells.
